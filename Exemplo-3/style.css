@@ -1,0 +1,21 @@
+/* Hierarquia: elemento < classe < id */
+
+h1 {
+    color: red;
+    font-size: 64px;
+    text-transform: uppercase;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#lore {
+    color: blue;
+}
+
+.paragrafo {
+    color: blueviolet;
+}
+
+/* Este significa a tag p que vem após o H1 */
+h1+p {
+    color: black;
+}
