@@ -1,0 +1,19 @@
+div {
+    /* Div já vem com display block por padrão */
+    border: solid;
+    border-color: darkred;
+    padding: 20px;
+    margin: 20px;
+}
+
+h3 {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+span {
+    border: darkred solid;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: large;
+    padding-inline: 20px;
+    margin-left: 20px;
+}
