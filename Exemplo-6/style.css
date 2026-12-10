@@ -1,0 +1,14 @@
+h1 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: darkred;
+}
+
+p {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: justify;
+}
+
+body {
+    background-color: white;
+    /* background-image: url("https://images.pexels.com/photos/40530476/pexels-photo-40530476.jpeg"); */
+}
