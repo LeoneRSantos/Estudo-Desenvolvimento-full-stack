@@ -4,7 +4,15 @@ body {
 
 main {
     margin: 40px;
-    align-items: center;
+}
+
+#div1 {
+    margin-left: 0;
+}
+
+a {
+    font-weight: bold;
+    text-decoration: none;
 }
 
 h3 {
