@@ -49,3 +49,30 @@ p {
     text-align: justify;
     color: #696969;
 }
+
+/* Fonte nos números na lista ordenada */
+ol li::marker {
+    font-size: 24px;
+    font-weight: bold;
+    /* ou o tamanho que você quiser, como 28px */
+}
+
+.lista-pontos {
+    padding-left: 0;
+    /* Remove o recuo padrão de 40px da lista */
+    margin-left: 0;
+    list-style-position: inside;
+    /* Mantém o número alinhado à esquerda junto com o título */
+}
+
+.lista-pontos h2 {
+    display: inline;
+    /* Evita que o título quebre para a linha de baixo do número */
+}
+
+.lista-pontos p,
+.lista-pontos img,
+.lista-pontos div {
+    margin-left: 0;
+    padding-left: 0;
+}
