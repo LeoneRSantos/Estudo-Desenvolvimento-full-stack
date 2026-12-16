@@ -59,14 +59,11 @@ img {
     margin-top: 40px;
 }
 
-#pCentralizado {
+.pCentralizado {
     text-align: center;
     color: #696969;
 }
 
-.paragrafo-e-texto {
-    align-items: start;
-}
 
 p {
     text-align: justify;
@@ -93,11 +90,9 @@ ol li::marker {
     /* Evita que o título quebre para a linha de baixo do número */
 }
 
-.lista-pontos p,
 .lista-pontos img,
 .lista-pontos div {
     margin-left: 0;
-    margin-bottom: 0;
     padding-left: 0;
 }
 
