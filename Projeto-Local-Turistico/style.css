@@ -74,5 +74,18 @@ ol li::marker {
 .lista-pontos img,
 .lista-pontos div {
     margin-left: 0;
+    margin-bottom: 0;
     padding-left: 0;
+}
+
+#casais {
+    color: #591B98;
+}
+
+#familias {
+    color: #E5245E;
+}
+
+#orcamento {
+    color: #E95E10;
 }
