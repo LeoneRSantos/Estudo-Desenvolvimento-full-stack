@@ -119,3 +119,20 @@ hr {
     border-top: 1px solid #696969;
     padding: 24px 0;
 }
+
+.texto-footer {
+    display: flex;
+    justify-content: center;
+    /* centraliza o conjunto na tela */
+    align-items: center;
+    /* alinha o SVG no meio vertical do texto */
+    gap: 6px;
+    /* espaçamento entre o texto e o SVG */
+    margin: 0;
+    padding: 24px 0;
+}
+
+.icone-svg {
+    width: 16px;
+    height: 16px;
+}
