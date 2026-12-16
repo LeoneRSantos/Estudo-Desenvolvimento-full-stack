@@ -68,14 +68,14 @@ img {
 
 p {
     text-align: justify;
-    color: #696969;
+    color: #333333;
 }
 
 /* Fonte nos números na lista ordenada */
 ol li::marker {
     font-size: 24px;
     font-weight: bold;
-    /* ou o tamanho que você quiser, como 28px */
+    color: #1B1B1B;
 }
 
 .lista-pontos {
