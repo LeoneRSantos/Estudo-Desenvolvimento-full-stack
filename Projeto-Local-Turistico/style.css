@@ -18,6 +18,21 @@ div {
 a {
     font-weight: bold;
     text-decoration: none;
+    color: #0C51A7;
+}
+
+h2 {
+    margin-top: 0;
+    margin-bottom: 0;
+    color: #1B1B1B;
+}
+
+#imgCenarios {
+    margin-top: 40px;
+}
+
+#pCenarios {
+    margin-top: 0;
 }
 
 h3 {
