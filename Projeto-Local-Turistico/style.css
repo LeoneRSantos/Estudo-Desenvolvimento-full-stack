@@ -89,3 +89,9 @@ ol li::marker {
 #orcamento {
     color: #E95E10;
 }
+
+hr {
+    border: none;
+    border-top: 1px solid #696969;
+    padding: 24px 0;
+}
