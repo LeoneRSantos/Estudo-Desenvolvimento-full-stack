@@ -8,3 +8,13 @@ body {
     /* Coloca espaços entre os itens do container */
     justify-content: space-around;
 }
+
+.posicionamento {
+    /* position:
+    fixed: se rolar a tela, ele permanece fixo
+    z-index: profundidade */
+    position: fixed;
+    width: 150px;
+    height: 150px;
+    background-color: red;
+}
