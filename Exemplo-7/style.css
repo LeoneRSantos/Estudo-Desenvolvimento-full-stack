@@ -21,5 +21,10 @@ body {
     position: fixed;
     width: 150px;
     height: 150px;
+    background-color: var(--bg-cor);
+}
+
+/* Pseudoclasse */
+div:hover {
     background-color: red;
 }
