@@ -10,8 +10,11 @@ body {
 .container {
     /* Deixa o container flexível. Grid deixaria com aspecto de grade. */
     display: flex;
-    /* Coloca espaços entre os itens do container */
-    justify-content: space-around;
+    /* Coloca espaços entre os itens do container 
+    around: espaço entre os itens e um pouco ao redor dos itens das pontas.
+    Evenly: espaço constante.
+    Between: espaço somente entre os elementos*/
+    justify-content: space-evenly;
 }
 
 .posicionamento {
