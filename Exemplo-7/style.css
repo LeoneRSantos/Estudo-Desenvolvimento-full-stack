@@ -7,6 +7,10 @@ body {
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
 
+span {
+    font-size: 24px;
+}
+
 .container {
     /* Deixa o container flexível. Grid deixaria com aspecto de grade. */
     display: flex;
