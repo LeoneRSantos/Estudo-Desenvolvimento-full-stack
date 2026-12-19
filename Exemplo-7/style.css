@@ -22,6 +22,10 @@ body {
     flex-end: coloca todos no final.
     center: coloca todos no centro */
     align-items: baseline;
+    /*flex-wrap: tamanho do container.
+    Se for adicionado, ele pode colocar um item ao lado do outro e aqueles que ultrapassarem o espaço da tela são colocados embaixo.
+    O align-itens funciona de forma semelhante ao justify-content*/
+    flex-wrap: wrap;
 }
 
 .posicionamento {
