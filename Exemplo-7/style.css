@@ -15,6 +15,13 @@ body {
     Evenly: espaço constante.
     Between: espaço somente entre os elementos*/
     justify-content: space-evenly;
+    /* Alinhamento dos itens.
+    baseline: alinha com a base do texto.
+    stretch: estica.
+    flex-start: coloca todos no topo.
+    flex-end: coloca todos no final.
+    center: coloca todos no centro */
+    align-items: baseline;
 }
 
 .posicionamento {
