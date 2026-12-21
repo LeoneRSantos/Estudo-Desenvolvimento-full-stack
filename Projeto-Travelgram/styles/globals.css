@@ -13,4 +13,20 @@
     --shape-transparency: rgba(255, 255, 255, 0.563);
     --text-color-primary: #313131;
     --text-color-secondary: #6C6C6C;
+
+    /* Textos */
+    --font-family: "Poppins", sans-serif;
+    /* text large */
+    --text-lg: bold 32px/125% var(--font-family);
+    /* Text medium */
+    --text-md: 14px/175% var(--font-family);
+    /* Text small */
+    --text-sm: 12px/175% var(--font-family);
+    --text: 16px/150% var(--font-family);
+}
+
+body {
+    background-color: var(--background-color);
+    /* Cor dos elementos de texto */
+    color: var(--text-color-secondary);
 }
