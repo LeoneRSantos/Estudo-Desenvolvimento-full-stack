@@ -1,5 +1,3 @@
-/*Observação: nav é o filho direto de container, precisa pegar toda a largura para obedecer o distanciamento dos elementos*/
-
 .nav {
     display: flex;
     align-items: center;
@@ -19,14 +17,4 @@
     height: 40px;
     border-radius: 50%;
     object-fit: cover;
-}
-
-.nav a {
-    text-decoration: none;
-    font: var(--text);
-    color: var(--text-color-secondary);
-}
-
-.nav a:hover {
-    color: var(--brand-color);
 }
