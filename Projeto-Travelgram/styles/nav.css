@@ -3,13 +3,16 @@
     align-items: center;
     justify-content: space-between;
     width: 100%;
-    padding: 20px;
+    padding-block: 20px;
+    /* Propriedades presentes no container */
+    padding-inline: 32px;
+    margin-inline: auto;
 }
 
 .nav-div {
     display: flex;
     align-items: center;
-    gap: 16px;
+    gap: 24px;
 }
 
 .nav-perfil {
