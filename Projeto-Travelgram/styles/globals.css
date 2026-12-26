@@ -30,3 +30,23 @@ body {
     /* Cor dos elementos de texto */
     color: var(--text-color-secondary);
 }
+
+a {
+    text-decoration: none;
+    font: var(--text);
+    color: inherit;
+}
+
+a:hover {
+    color: var(--brand-color);
+    text-decoration: underline;
+}
+
+.container {
+    padding-inline: 32px;
+    margin-inline: auto;
+}
+
+.bg-surface-color {
+    background-color: var(--surface-color);
+}
