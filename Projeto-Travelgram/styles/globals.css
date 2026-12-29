@@ -50,3 +50,15 @@ a:hover {
 .bg-surface-color {
     background-color: var(--surface-color);
 }
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-inline: 32px;
+    margin-inline: auto;
+}
+
+.bg-surface-color .container {
+    padding-block: 32px;
+}
