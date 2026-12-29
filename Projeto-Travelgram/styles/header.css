@@ -18,6 +18,13 @@
     color: var(--text-color-secondary);
 }
 
+.perfil img {
+    width: 176px;
+    height: 176px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
 #perfil-info {
     max-width: 384px;
 }
