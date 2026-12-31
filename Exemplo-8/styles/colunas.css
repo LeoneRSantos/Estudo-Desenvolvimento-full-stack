@@ -1,9 +1,3 @@
-:root {
-    margin: 0;
-    padding: 0;
-    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-}
-
 #colunas {
     /*Grid enxerga a tela como uma tabela, com linhas e colunas*/
     display: grid;
@@ -17,6 +11,6 @@
     border: 2px solid blue;
 }
 
-span {
+#colunas span {
     border: 2px solid blue
 }
