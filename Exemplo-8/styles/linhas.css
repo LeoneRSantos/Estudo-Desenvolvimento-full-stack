@@ -1,0 +1,14 @@
+#linhas {
+    display: grid;
+    grid-template-rows: repeat(3, 1fr);
+    gap: 4px;
+    margin-top: 8px;
+}
+
+#linhas div {
+    border: 2px solid red;
+}
+
+#linhas span {
+    border: 2px solid red;
+}
