@@ -1,0 +1,22 @@
+:root {
+    margin: 0;
+    padding: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+#colunas {
+    /*Grid enxerga a tela como uma tabela, com linhas e colunas*/
+    display: grid;
+    /*fr significa fração da largura da tela, repeat é uma função para repetir
+    Tudo que sobrar depois do primeiro parâmetro vai pra baixo*/
+    grid-template-columns: repeat(3, 1fr);
+    gap: 4px;
+}
+
+#colunas>div {
+    border: 2px solid blue;
+}
+
+span {
+    border: 2px solid blue
+}
