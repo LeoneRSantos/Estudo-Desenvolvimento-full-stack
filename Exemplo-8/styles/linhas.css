@@ -7,6 +7,9 @@
 
 #linhas div {
     border: 2px solid red;
+    /*grid-row-start define em qual linha virtual o elemento começa e grid-row-end, em qual ele termina*/
+    grid-row-start: 1;
+    grid-row-end: 3;
 }
 
 #linhas span {
