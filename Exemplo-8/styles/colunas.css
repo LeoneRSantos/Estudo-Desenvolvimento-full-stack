@@ -4,7 +4,8 @@
     /*fr significa fração da largura da tela, repeat é uma função para repetir
     Tudo que sobrar depois do primeiro parâmetro vai pra baixo*/
     grid-template-columns: repeat(3, 1fr);
-    gap: 4px;
+    gap: 8px;
+    margin-block: 16px;
 }
 
 #colunas>div {
