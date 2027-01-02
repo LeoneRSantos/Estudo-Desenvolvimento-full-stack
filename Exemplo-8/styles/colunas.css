@@ -1,3 +1,7 @@
+h1 {
+    margin-block: 16px;
+}
+
 #colunas {
     /*Grid enxerga a tela como uma tabela, com linhas e colunas*/
     display: grid;
