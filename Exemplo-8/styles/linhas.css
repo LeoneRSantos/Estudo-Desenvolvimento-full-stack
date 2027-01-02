@@ -1,8 +1,8 @@
 #linhas {
     display: grid;
     grid-template-rows: repeat(3, 1fr);
-    gap: 4px;
-    margin-top: 8px;
+    gap: 8px;
+    margin-block: 8px;
 }
 
 #linhas div {
